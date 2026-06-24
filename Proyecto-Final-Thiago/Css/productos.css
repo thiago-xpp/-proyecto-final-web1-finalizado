@@ -1,0 +1,70 @@
+
+.pcGamers {
+   display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 240px;
+  text-align: center;
+  height: 600px;
+   padding:15px;
+  border: 1px rgb(175, 175, 175) solid;
+   border-radius: 20px;
+   background-color: white;
+}
+
+
+.laptopArt {
+    display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 240px;
+  text-align: center;
+  height: 600px;
+  padding:15px;
+  border: 1px rgb(175, 175, 175) solid;
+  border-radius: 20px;
+  background-color: white;
+ }
+
+
+
+.tabletsArt {
+     display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 240px;
+  text-align: center;
+  height: 600px;
+   padding:15px;
+  border: 1px rgb(175, 175, 175) solid;
+   border-radius: 20px;
+   background-color: white;
+ 
+}
+
+.celularesArt {
+   display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 240px;
+  text-align: center;
+  height: 600px;
+ padding:15px;
+  margin-top: 180px;
+  border: 1px rgb(175, 175, 175) solid;
+   border-radius: 20px;
+   background-color: white;
+}
+
+article:hover {
+  transform: scale(1.05);
+}
+
